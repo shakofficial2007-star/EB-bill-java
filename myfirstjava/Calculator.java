@@ -10,7 +10,7 @@ public class Calculator {
         char op;
 
         System.out.println("================================");
-        System.out.println("       JAVA CALCULATOR");
+        System.out.println("       JAVaA CALCULATOR");
         System.out.println("================================");
 
         System.out.print("Enter first number: ");
